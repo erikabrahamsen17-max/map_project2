@@ -1,0 +1,47 @@
+html {
+    background-color:#FDF0E4;
+    font-family: 'DM Sans', sans-serif;
+    
+}
+
+.top_wordmark {
+    position: relative;
+    width: 20%;
+    height: 100px;
+}
+
+body {
+    max-width: 800px;   
+    margin: 0 auto;    
+    padding: 0 20px;
+}
+
+.top_wordmark,
+.ossoff_photo,
+.kemp_photo {
+    display: block;
+    margin: 0 auto;     
+}
+
+.ossoff_photo,
+.kemp_photo {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid #000000;
+
+}
+
+.map {
+    justify-content: center;
+}
+
+.kemp_photo {
+    padding-top:8px;
+    padding-bottom:8px;
+}
+
+.footer {
+    padding-bottom:40px;
+}
